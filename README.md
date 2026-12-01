@@ -34,5 +34,5 @@ Máxima dificultad: soldados muy rápidos, mucha lava y persecución a mayor dis
 ## Creadores
 | Nombre | Código | Correo UTP | Usuario GitHub |
 | ------------ | ------ | ----------- | -------------- |
-| Daniel Valencia | TU_CÓDIGO | TU_CORREO@utp.edu.co | danielvalencia5-eng |
-| Integrante 2 | | @utp.edu.co | |
+| Daniel Valencia | TU_CÓDIGO | daniel.valencia5@utp.edu.co | danielvalencia5-eng |
+| Integrante JL | | @utp.edu.co | |
